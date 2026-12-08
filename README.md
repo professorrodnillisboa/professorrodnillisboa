@@ -13,16 +13,28 @@ Pesquiso Educação Maker e engajamento no ensino de Ciências e Matemática. So
 - HTML, CSS e JavaScript para jogos e simulações de Matemática
 - Computação quântica (especialização em andamento na PUC Minas)
 
-## 🚀 Projetos
+## 🧪 Simulações interativas
+
+Simulações em HTML, CSS e JavaScript criadas para o portal [Ciência Makers](https://cienciamakers.com.br). Cada uma abre direto no navegador.
+
+| Simulação | Tema | Abrir |
+|---|---|---|
+| [Área do círculo](https://github.com/professorrodnillisboa/area-circulo) | Dedução de πR² pelo método de Arquimedes | [▶️ abrir](https://professorrodnillisboa.github.io/area-circulo/) |
+| [Biogeografia de ilhas](https://github.com/professorrodnillisboa/biogeografia-ilhas) | Tamanho, isolamento e biodiversidade | [▶️ abrir](https://professorrodnillisboa.github.io/biogeografia-ilhas/) |
+
+## 🔧 Projetos maker
 
 | Projeto | O que é |
 |---|---|
-| [Medidor da velocidade do som](https://github.com/professorrodnillisboa/medidor-velocidade-do-som) | Medida da velocidade do som com Arduino e sensor ultrassônico |
-| [Ciência Makers](https://cienciamakers.com.br) | Jogos e simulações de Matemática criados no Lab Maker STEAM |
-| Desafio Maker FECAP | Competição maker para estudantes do ensino médio |
-| Calorimetria com DS18B20 | Atividade investigativa de calorimetria com Arduino |
-| Matrizes no UNO R4 | Aula investigativa de matrizes usando a matriz de LEDs do Arduino UNO R4 |
-| Jogo do boné | Jogo de corrida controlado por um boné com MPU6050 via Bluetooth |
+| [Medidor da velocidade do som](https://github.com/professorrodnillisboa/medidor-velocidade-do-som) | Arduino e sensor ultrassônico para medir a velocidade do som |
+| [Velocímetro com laser e LDR](https://github.com/professorrodnillisboa/velocimetro-arduino-laser-ldr) | Velocidade média com Arduino, módulos laser e LDR |
+| [Lançamento horizontal](https://github.com/professorrodnillisboa/lancamento-horizontal) | Tiro ao alvo com velocidade medida pelo Arduino |
+| [Raio do anemômetro](https://github.com/professorrodnillisboa/raio-do-anemometro) | Raio do anemômetro a partir do RPM |
+| [Catavento automatizado](https://github.com/professorrodnillisboa/catavento-motor-de-passo) | Motor de passo e Arduino em competição de ABP |
+| [Iris Tracker](https://github.com/professorrodnillisboa/iris-tracker) | Rastreamento ocular com MediaPipe controlando o Arduino |
+| [EcoMonitor](https://github.com/professorrodnillisboa/ecomonitor-ndvi) | Classificação de desmatamento por NDVI em Python |
+| [Sismos e USGS](https://github.com/professorrodnillisboa/sismos-usgs) | Terremotos em tempo real com a API da USGS |
+| [Cosmologias ameríndias](https://github.com/professorrodnillisboa/cosmologias-amerindias) | Alinhamento solar de Kukulcán com astropy |
 
 ## 📚 Publicações
 
@@ -60,5 +72,7 @@ Lista completa no [Google Acadêmico](https://scholar.google.com/citations?user=
 
 - Site: [professorrodnil.com.br](https://professorrodnil.com.br)
 - Instagram: [@professorrodnil](https://instagram.com/professorrodnil)
-- YouTube: [Ciência Makers](https://www.youtube.com/c/ProfessorRodnil)
+- YouTube: [Ciência Makers](https://www.youtube.com/@cienciamakers)
+- TikTok: [@professorrodnil](https://www.tiktok.com/@professorrodnil)
+- Portal: [cienciamakers.com.br](https://cienciamakers.com.br)
 - E-mail: rodnilmoreiras@gmail.com
