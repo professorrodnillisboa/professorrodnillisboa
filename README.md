@@ -40,6 +40,11 @@ Simulações em HTML, CSS e JavaScript criadas para o portal [Ciência Makers](h
 
 **[▶️ Abrir a página dos jogos](https://professorrodnillisboa.github.io/jogos-educativos/)** · [código](https://github.com/professorrodnillisboa/jogos-educativos)
 
+## 🌐 Sites
+
+- [professorrodnil.com.br](https://professorrodnil.com.br): site pessoal e acadêmico · [código](https://github.com/professorrodnillisboa/site-professorrodnil)
+- [cienciamakers.com.br](https://cienciamakers.com.br): portal com as simulações, os jogos e os projetos maker acima
+
 ## 🔧 Projetos maker
 
 | Projeto | O que é |
