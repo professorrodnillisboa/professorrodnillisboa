@@ -20,6 +20,7 @@ Simulações em HTML, CSS e JavaScript criadas para o portal [Ciência Makers](h
 | Simulação | Tema | Abrir |
 |---|---|---|
 | [Área do círculo](https://github.com/professorrodnillisboa/area-circulo) | Matemática: πR² pelo método de Arquimedes | [▶️ abrir](https://professorrodnillisboa.github.io/area-circulo/) |
+| [Transformações lineares](https://github.com/professorrodnillisboa/transformacoes-lineares) | Matemática: matrizes 2x2 no plano | [▶️ abrir](https://professorrodnillisboa.github.io/transformacoes-lineares/) |
 | [Corrente elétrica](https://github.com/professorrodnillisboa/corrente-eletrica) | Física: elétrons em circuitos e Lei de Ohm | [▶️ abrir](https://professorrodnillisboa.github.io/corrente-eletrica/) |
 | [Lei de Snell](https://github.com/professorrodnillisboa/lei-de-snell) | Física: refração e reflexão total | [▶️ abrir](https://professorrodnillisboa.github.io/lei-de-snell/) |
 | [Fenda dupla](https://github.com/professorrodnillisboa/fenda-dupla) | Física moderna: dualidade onda-partícula | [▶️ abrir](https://professorrodnillisboa.github.io/fenda-dupla/) |
@@ -28,9 +29,16 @@ Simulações em HTML, CSS e JavaScript criadas para o portal [Ciência Makers](h
 | [Radioisótopos](https://github.com/professorrodnillisboa/radioisotopos) | Física nuclear: C-14, I-131 e U-235 | [▶️ abrir](https://professorrodnillisboa.github.io/radioisotopos/) |
 | [Massa crítica](https://github.com/professorrodnillisboa/massa-critica) | Física nuclear: fissão e reação em cadeia | [▶️ abrir](https://professorrodnillisboa.github.io/massa-critica/) |
 | [Reator nuclear](https://github.com/professorrodnillisboa/reator-nuclear) | Física nuclear: controle das barras de cádmio | [▶️ abrir](https://professorrodnillisboa.github.io/reator-nuclear/) |
+| [Esfera de Bloch](https://github.com/professorrodnillisboa/esfera-de-bloch) | Computação quântica: estados de um qubit | [▶️ abrir](https://professorrodnillisboa.github.io/esfera-de-bloch/) |
 | [Biogeografia de ilhas](https://github.com/professorrodnillisboa/biogeografia-ilhas) | Ecologia: tamanho, isolamento e biodiversidade | [▶️ abrir](https://professorrodnillisboa.github.io/biogeografia-ilhas/) |
 | [Seleção natural](https://github.com/professorrodnillisboa/selecao-natural-biston-betularia) | Evolução: mariposas *Biston betularia* | [▶️ abrir](https://professorrodnillisboa.github.io/selecao-natural-biston-betularia/) |
 | [Carrinho Web IA](https://github.com/professorrodnillisboa/carrinho-ia) | Robótica: carrinho Arduino guiado por IA no navegador | [▶️ abrir](https://professorrodnillisboa.github.io/carrinho-ia/) |
+
+## 🎮 Jogos educativos
+
+17 jogos de Matemática e Ciências que rodam no navegador: tabuada, potências, radiciação, equações, óptica, ecologia e dois jogos integrados ao Arduino. Alguns usam a webcam como controle.
+
+**[▶️ Abrir a página dos jogos](https://professorrodnillisboa.github.io/jogos-educativos/)** · [código](https://github.com/professorrodnillisboa/jogos-educativos)
 
 ## 🔧 Projetos maker
 
